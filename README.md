@@ -14,7 +14,7 @@ Gestiune-Biblioteca-Desktop/
 
 ## 2. Prototip Interactiv (Figma)
 
-* **Link prototip Figma:** [Deschide prototipul interactiv în Figma](LINK_FIGMA_AICI)
+* **Link prototip Figma:** [Deschide prototipul interactiv în Figma]([LINK_FIGMA_AICI](https://www.figma.com/design/35OSL6NVMRHr4KM5CQ6YYS/Untitled?node-id=0-1&t=Wdn3Z6AYsXRzpNzI-1))
 
 Ecrane implementate și conectate în modul *Prototype*:
 1. **Catalogul principal al cărților** — vizualizare fond de carte, căutare și filtrare după gen/status.
